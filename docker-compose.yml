@@ -1,0 +1,7 @@
+services:
+  coil100-app:
+    build: .
+    ports: ["8501:8501"]
+    volumes:
+      - ./checkpoints:/app/checkpoints:ro
+      - ./reports:/app/reports:ro
