@@ -1,0 +1,14 @@
+{
+  "python": "3.11.15",
+  "platform": "Linux-7.0.4-200.fc44.x86_64-x86_64-with-glibc2.43",
+  "cpu_count": 4,
+  "memory_bytes": {
+    "MemTotal": 12403867648,
+    "MemAvailable": 4329668608
+  },
+  "disk_free_bytes": 362270289920,
+  "cuda_available": false,
+  "cuda_device": null,
+  "torch": "2.15.0+cpu",
+  "torchvision": "0.29.2+cpu"
+}
