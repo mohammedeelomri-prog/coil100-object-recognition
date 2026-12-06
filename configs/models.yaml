@@ -1,0 +1,10 @@
+models:
+  custom_cnn: {family: custom, pretrained: false}
+  lenet5: {family: custom, pretrained: false}
+  alexnet: {family: custom, pretrained: false}
+  vgg16: {family: torchvision, pretrained: true}
+  resnet18: {family: torchvision, pretrained: true}
+  resnet50: {family: torchvision, pretrained: true}
+  densenet121: {family: torchvision, pretrained: true}
+  mobilenet_v3: {family: torchvision, pretrained: true}
+  efficientnet_b0: {family: torchvision, pretrained: true}

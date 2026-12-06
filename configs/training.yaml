@@ -1,0 +1,4 @@
+modes:
+  quick: {epochs: 2, models: [custom_cnn], max_train_batches: 8, max_val_batches: 2}
+  standard: {epochs: 30, models: [custom_cnn, resnet18, mobilenet_v3]}
+  full: {epochs: 60, models: [custom_cnn, lenet5, alexnet, vgg16, resnet18, resnet50, densenet121, mobilenet_v3, efficientnet_b0]}
