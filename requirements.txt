@@ -1,0 +1,16 @@
+torch>=2.2
+torchvision>=0.17
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+opencv-python-headless>=4.9
+Pillow>=10
+matplotlib>=3.8
+seaborn>=0.13
+optuna>=3.5
+tensorboard>=2.16
+streamlit>=1.32
+PyYAML>=6
+pytest>=8
+ruff>=0.3
+
