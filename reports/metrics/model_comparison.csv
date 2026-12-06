@@ -1,0 +1,2 @@
+Architecture,Accuracy,Precision,Recall,F1-Score,Top-5 Accuracy,Parameters,Training Time (s),Inference Time (ms/image),Checkpoint Size (bytes)
+custom_cnn,0.9975,0.9976923076923078,0.9975,0.9974956521739131,1.0,414596,426.96070040899974,17.224344347502363,1670133

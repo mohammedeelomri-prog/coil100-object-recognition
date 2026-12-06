@@ -1,0 +1,8 @@
+[
+  {
+    "architecture": "custom_cnn",
+    "best_val_accuracy": 0.9991666666666666,
+    "best_epoch": 16,
+    "checkpoint": "checkpoints/custom_cnn/best.pt"
+  }
+]
